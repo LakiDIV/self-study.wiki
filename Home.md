@@ -1,0 +1,2 @@
+Welcome to the self-study wiki!
+This repository is a record of my ongoing self-study endeavors. It is a place for me to track my goals, resources, and achievements as I work to improve my skills and knowledge in various areas. By publicly sharing my progress, I hope to hold myself accountable and stay motivated as I continue to learn and grow. Feel free to use this repository as a source of inspiration or guidance as you embark on your own self-study journey.
